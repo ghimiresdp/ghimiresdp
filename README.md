@@ -1,5 +1,7 @@
 # Sudip Ghimire
 
+🇬🇧 **English** | 🇳🇵 [नेपाली](https://github.com/ghimiresdp/ghimiresdp/blob/main/README.ne.md) | 🇯🇵 [日本語](https://github.com/ghimiresdp/ghimiresdp/blob/main/README.ja.md)
+
 🇳🇵 _सुदिप घिमिरे_ | 🇯🇵 _ギミレ・スディップ_
 
 ![Cover Photo](res/cover.jpg)
