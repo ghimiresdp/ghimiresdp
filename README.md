@@ -6,9 +6,8 @@
 
 ---
 
-- I'm a Systems engineer operating below the standard abstraction layers.
-- With roots in hardware, electronics, and IoT, I specialize in building
-  concurrent backends, distributed architectures, and custom systems tooling.
+- I'm a software engineer with a background in electronics and IoT.
+- I build backends, real-time web systems, and Rust command-line tools.
 - I enjoy building tools, not just apps — state, sync, correctness, and
   performance
 
@@ -20,7 +19,7 @@
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-- **Focus:** Asynchronous runtimes (`Tokio`), custom CLI tool distribution, memory safety without garbage collection, and raw resource optimization.
+- **Focus:** Async Rust with `Tokio`, and building and distributing command-line tools.
 
 ### 🌐 Backend & Distributed Infrastructure
 
@@ -30,7 +29,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-- **Focus:** High-throughput polyglot microservices, multi-tenant database synchronization, and real-time state orchestration via WebSockets.
+- **Focus:** REST and GraphQL APIs, microservices, and real-time collaboration over WebSockets.
 
 ### 🔌 Embedded Systems & IoT
 
@@ -48,48 +47,48 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 
-- **AWS Ecosystem:** Production experience orchestrating container clusters (`ECS`), event-driven serverless computing (`Lambda`), elastic resources (`EC2`), decoupled notification queues (`SNS`), and scalable messaging components (`SES`).
-- **GCP Infrastructure:** Practical insights into managed cloud environments, storage abstractions, and foundational computing pipelines.
-- **CI/CD & Automation:** Building, testing, and distributing packages via automated execution tracks using both **GitHub Actions** and enterprise-grade **CircleCI** matrices.
-- **Observability & Health:** Implementing log aggregation, synthetic monitoring, performance telemetry tracing, and live system metrics inside **Datadog**.
-- **Orchestration & Env:** Containerizing cross-language microservices with Docker and maintaining deterministic Linux host runtime configurations.
+- **AWS:** Serverless functions (`Lambda`), containers (`ECS`), virtual machines (`EC2`), notifications (`SNS`), and email (`SES`).
+- **GCP:** Working familiarity with Google Cloud.
+- **CI/CD:** Building, testing, and releasing packages with GitHub Actions and CircleCI.
+- **Monitoring:** Logs and metrics in Datadog.
+- **Containers:** Packaging services with Docker and running them on Linux.
 
-## 📂 Core Implementations & Reference Libraries
+## 📂 Projects
 
-### 🚀 Featured Systems Tooling
+### 🚀 Systems Tools
 
 #### 🦀 [furl-cli](https://github.com/ghimiresdp/furl-cli)
 
-**_High-Performance Multithreaded Async Download Engine_**
+**_Multithreaded Async File Downloader_**
 
 - **Core Stack:** `Rust` | `Tokio` | `Reqwest` | `Indicatif`
-- **Architecture:** Implements a decoupled library-and-binary crate ecosystem. Features an asynchronous chunk-splitting execution loop restricted to a strict 10MB maximum chunk buffer to optimize OS network interfaces and memory consumption.
-- **Status:** Fully Functional / Active Maintenance. Distributed natively via Crates.io and WinGet.
+- **Architecture:** A library crate (`furl-core`) with a CLI built on top. Splits large files into ranges, 10MB at most by default, and downloads several at once with a fixed-size worker pool.
+- **Status:** Actively maintained. Available from Crates.io and WinGet.
 
 #### 🎛️ [tunecraft](https://github.com/ghimiresdp/tunecraft)
 
-**_Linux System Tuning from One Place, with a CLI and TUI_**
+**_Safe, Reversible Linux Tuning, with a CLI and TUI_**
 
 - **Core Stack:** `Rust` | `Ratatui` | `Clap` | `systemd` | `sysctl` | `zram`
 - **Architecture:** Splits into `core`, `tui`, and `cli` crates. Tuning modules only read the system and return the changes they want, so every change can be previewed as a diff, applied with a snapshot, and reverted in one step.
-- **Status:** Active Development. Covers memory settings and zram on systemd distros today. Distributed via Crates.io and static binaries for x86_64 and arm64.
+- **Status:** In active development. Covers memory settings and zram on systemd distros today. Available from Crates.io and as static binaries for x86_64 and arm64.
 
 ---
 
-### 📚 Structural & Educational References
+### 📚 Learning Resources
 
 #### ⚔️ [rust-raid](https://github.com/ghimiresdp/rust-raid)
 
-**_Idiomatic Rust Design Patterns & Concurrency Sandbox_**
+**_Rust Algorithms, Design Patterns, and Concurrency Examples_**
 
-- **Core Stack:** `Rust` (Async/Await, Multithreading, Unsafe Sandbox)
-- **Purpose:** A structured open-source reference mapping out complex language paradigms. Focuses on safe memory management without a Garbage Collector, dynamic dispatch traits, explicit type-system constraints, and manual multi-threaded worker configurations (`std::thread`, `Futures`).
-- **Status:** Curated Patterns Archive (Stable implementations with occasional additions).
+- **Core Stack:** `Rust` | `Tokio`
+- **Purpose:** Runnable examples for Rust learners: data structures and algorithms, design patterns, smart pointers, macros, `unsafe`, async tasks, and threads, plus a few small demo projects.
+- **Status:** Stable, with occasional additions.
 
 #### 🐍 [python-perks](https://github.com/ghimiresdp/python-perks)
 
-**_Advanced Python Optimization & Design Patterns_**
+**_Python Course Notes, Examples, and Exercises_**
 
-- **Core Stack:** `Python` (Advanced Metaprogramming, Multiprocessing, Asyncio)
-- **Purpose:** A comprehensive code repository illustrating clean software design principles in Python. Features deep dives into custom context managers, decorator architectures, memory-optimized generator loops, and high-performance concurrent scheduling.
-- **Status:** Curated Patterns Archive (Stable implementations with occasional additions).
+- **Core Stack:** `Python` | `unittest` | `pytest`
+- **Purpose:** Notes and quizzes that go from the basics to OOP, decorators, type hints, and testing, along with common algorithms, data structures, and design patterns.
+- **Status:** Stable, with occasional additions.
