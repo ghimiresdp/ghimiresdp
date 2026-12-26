@@ -7,7 +7,8 @@
 ---
 
 - I'm a software engineer with a background in electronics and IoT.
-- I build backends, real-time web systems, and Rust command-line tools.
+- I build backends, real-time web systems, blockchain applications, and Rust
+  command-line tools.
 - I enjoy building tools, not just apps — state, sync, correctness, and
   performance
 
@@ -30,6 +31,14 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 - **Focus:** REST and GraphQL APIs, microservices, and real-time collaboration over WebSockets.
+
+### ⛓️ Blockchain & Web3
+
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Optimism](https://img.shields.io/badge/Optimism-FF0420?style=flat-square&logo=optimism&logoColor=white)
+
+- **Focus:** Writing, testing, and deploying `Solidity` smart contracts (ERC-20 and ERC-721) with `Hardhat`, connecting them to web apps, and building digital credentials as NFTs.
 
 ### 🔌 Embedded Systems & IoT
 
@@ -72,6 +81,18 @@
 - **Core Stack:** `Rust` | `Ratatui` | `Clap` | `systemd` | `sysctl` | `zram`
 - **Architecture:** Splits into `core`, `tui`, and `cli` crates. Tuning modules only read the system and return the changes they want, so every change can be previewed as a diff, applied with a snapshot, and reverted in one step.
 - **Status:** In active development. Covers memory settings and zram on systemd distros today. Available from Crates.io and as static binaries for x86_64 and arm64.
+
+---
+
+### ⛓️ Blockchain
+
+#### 🎓 Learn To Earn ([contracts](https://github.com/henkaku-center/cit-coin-contract), [web app](https://github.com/henkaku-center/cit-coin-ui))
+
+**_Decentralized Learning App with Token Rewards and NFTs_**
+
+- **Core Stack:** `Solidity` | `Hardhat` | `Next.js` | `ethers` | `wagmi`
+- **Role:** Led the design, development, and deployment, and top contributor to both repositories. Built for the Henkaku Center at Chiba Institute of Technology.
+- **Status:** First deployed to Polygon, then to Optimism for the second iteration.
 
 ---
 
