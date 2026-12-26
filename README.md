@@ -12,8 +12,6 @@
 - I enjoy building tools, not just apps — state, sync, correctness, and
   performance
 
-## Tools I use
-
 ## 🛠️ Core Stack & Domains
 
 ### 🚀 Systems & Concurrency
@@ -62,7 +60,7 @@
 
 #### 🦀 [furl-cli](https://github.com/ghimiresdp/furl-cli)
 
-*High-Performance Multithreaded Async Download Engine_
+**_High-Performance Multithreaded Async Download Engine_**
 
 - **Core Stack:** `Rust` | `Tokio` | `Reqwest` | `Indicatif`
 - **Architecture:** Implements a decoupled library-and-binary crate ecosystem. Features an asynchronous chunk-splitting execution loop restricted to a strict 10MB maximum chunk buffer to optimize OS network interfaces and memory consumption.
