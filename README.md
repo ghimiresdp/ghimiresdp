@@ -68,6 +68,14 @@
 - **Architecture:** Implements a decoupled library-and-binary crate ecosystem. Features an asynchronous chunk-splitting execution loop restricted to a strict 10MB maximum chunk buffer to optimize OS network interfaces and memory consumption.
 - **Status:** Fully Functional / Active Maintenance. Distributed natively via Crates.io and WinGet.
 
+#### 🎛️ [tunecraft](https://github.com/ghimiresdp/tunecraft)
+
+**_Linux System Tuning from One Place, with a CLI and TUI_**
+
+- **Core Stack:** `Rust` | `Ratatui` | `Clap` | `systemd` | `sysctl` | `zram`
+- **Architecture:** Splits into `core`, `tui`, and `cli` crates. Tuning modules only read the system and return the changes they want, so every change can be previewed as a diff, applied with a snapshot, and reverted in one step.
+- **Status:** Active Development. Covers memory settings and zram on systemd distros today. Distributed via Crates.io and static binaries for x86_64 and arm64.
+
 ---
 
 ### 📚 Structural & Educational References
